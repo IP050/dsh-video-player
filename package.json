@@ -1,6 +1,6 @@
 {
   "name": "dsh-video-player",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Floating, draggable, resizable video scene player for DeepSeek Harness. Plays scene-per-MP4 clips from a Stash-style scene server, plus best-effort YouTube / Twitch / Jellyfin / custom links.",
   "type": "module",
   "main": "lib/index.js",
