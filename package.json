@@ -17,11 +17,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/<your-username>/dsh-video-player.git"
+    "url": "git+https://github.com/IP050/dsh-video-player.git"
   },
-  "homepage": "https://github.com/<your-username>/dsh-video-player#readme",
+  "homepage": "https://github.com/IP050/dsh-video-player#readme",
   "bugs": {
-    "url": "https://github.com/<your-username>/dsh-video-player/issues"
+    "url": "https://github.com/IP050/dsh-video-player/issues"
   },
   "exports": {
     ".": {
