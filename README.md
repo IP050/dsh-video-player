@@ -1,5 +1,9 @@
 # dsh-video-player
 
+![Video player mid-Stash](assets/when_u_mid_stash.png)
+
+![Video player on Stash](assets/when_u_stash.png)
+
 A floating, draggable, resizable **video player** for DeepSeek Harness (DSH).
 It mounts a small window over the web UI that plays scene-per-MP4 clips from a
 Stash-style scene server — propping a video feed beside your chat and paging
